@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hotel Corinth — Where Ancient Elegance Meets Modern Luxury. Book your stay in Corinth, Greece.">
+  <title>Hotel Corinth | Where Ancient Elegance Meets Modern Luxury</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header id="header">
+    <nav class="navbar container">
+      <a href="#home" class="logo">
+        <svg class="logo-svg" width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="24" height="3" rx="1.5" fill="currentColor"/>
+          <rect x="3" y="4" width="20" height="2" rx="1" fill="currentColor"/>
+          <rect x="3.5" y="6" width="3.5" height="13" rx="1" fill="currentColor"/>
+          <rect x="11.25" y="6" width="3.5" height="13" rx="1" fill="currentColor"/>
+          <rect x="19" y="6" width="3.5" height="13" rx="1" fill="currentColor"/>
+          <rect x="3" y="19" width="20" height="2" rx="1" fill="currentColor"/>
+          <rect x="1" y="21" width="24" height="3" rx="1.5" fill="currentColor"/>
+        </svg>
+        <span class="logo-text">Corinth</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#rooms">Rooms</a></li>
+        <li><a href="#amenities">Amenities</a></li>
+        <li><a href="#attractions">Attractions</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+      <a href="#rooms" class="btn btn-primary nav-book">Book Now</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </nav>
+  </header>
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <main>
+
+    <!-- ===================== HERO ===================== -->
+    <section id="home" class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content container">
+        <p class="hero-subtitle">Welcome to Hotel Corinth</p>
+        <h1 class="hero-title">Where Ancient Elegance<br>Meets Modern Luxury</h1>
+        <p class="hero-tagline">
+          Nestled in the heart of historic Corinth, Greece — experience world-class
+          hospitality where timeless beauty and contemporary comfort unite.
+        </p>
+        <div class="hero-actions">
+          <a href="#rooms" class="btn btn-primary">Book Now</a>
+          <a href="#about" class="btn btn-outline">Discover More</a>
+        </div>
+      </div>
+      <div class="hero-scroll-indicator">
+        <span class="scroll-line"></span>
+        <span class="scroll-text">Scroll</span>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section id="about" class="about section-padding">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-image" data-animate>
+            <div class="about-img-placeholder"></div>
+            <div class="about-badge">
+              <span class="badge-label">Est.</span>
+              <span class="badge-year">2008</span>
+            </div>
+          </div>
+          <div class="about-content" data-animate data-delay="2">
+            <span class="section-label">Our Story</span>
+            <h2 class="section-title">A Sanctuary in the Heart of Ancient Corinth</h2>
+            <p class="about-text">
+              Hotel Corinth stands as a beacon of refined hospitality in one of Greece's most
+              historically rich cities. Located steps from the ancient ruins and the shimmering
+              Gulf of Corinth, our property blends classical Greek architecture with contemporary
+              elegance to offer an unparalleled experience.
+            </p>
+            <p class="about-text">
+              From our rooftop terrace overlooking Acrocorinth to our sun-drenched Mediterranean
+              gardens, every corner of Hotel Corinth is designed to transport you into a world
+              of timeless beauty and effortless comfort.
+            </p>
+            <div class="about-stats">
+              <div class="stat-item">
+                <span class="stat-number" id="stat1">48</span>
+                <span class="stat-label">Luxury Rooms</span>
+              </div>
+              <div class="stat-item">
+                <div class="stat-number-row"><span class="stat-number" id="stat2">16</span><span class="stat-plus">+</span></div>
+                <span class="stat-label">Years of Excellence</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number" id="stat3">4.9</span>
+                <span class="stat-label">Guest Rating</span>
+              </div>
+            </div>
+            <a href="#rooms" class="btn btn-primary">Explore Rooms</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== AMENITIES ===================== -->
+    <section id="amenities" class="amenities section-padding bg-light">
+      <div class="container">
+        <div class="section-header" data-animate>
+          <span class="section-label">What We Offer</span>
+          <h2 class="section-title">World-Class Amenities</h2>
+          <p class="section-desc">Every detail curated for your comfort and pleasure</p>
+        </div>
+        <div class="amenities-grid">
+
+          <div class="amenity-card" data-animate data-delay="1">
+            <div class="amenity-icon">
+              <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M20 8C12.268 8 6 12.268 6 17.5c0 2.9 1.8 5.5 4.6 7.3L9 30h4l1-3h12l1 3h4l-1.6-5.2C32.2 23 34 20.4 34 17.5 34 12.268 27.732 8 20 8z" stroke="#c9a84c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M13 17.5c0-3.866 3.134-7 7-7s7 3.134 7 7" stroke="#c9a84c" stroke-width="2" stroke-linecap="round"/>
+                <path d="M16.5 17.5c0-1.933 1.567-3.5 3.5-3.5s3.5 1.567 3.5 3.5" stroke="#c9a84c" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="20" cy="17.5" r="1.5" fill="#c9a84c"/>
+              </svg>
+            </div>
+            <h3 class="amenity-name">Free WiFi</h3>
+            <p class="amenity-desc">High-speed connectivity throughout every corner of the property</p>
+          </div>
+
+          <div class="amenity-card" data-animate data-delay="2">
+            <div class="amenity-icon">
+              <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M8 28h24M20 22v6M12 22h16a2 2 0 002-2v-8a2 2 0 00-2-2H12a2 2 0 00-2 2v8a2 2 0 002 2z" stroke="#c9a84c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="20" cy="16" r="2" fill="#c9a84c"/>
+              </svg>
+            </div>
+            <h3 class="amenity-name">Room Service</h3>
+            <p class="amenity-desc">24-hour in-room dining with curated Greek and Mediterranean cuisine</p>
+          </div>
+
+          <div class="amenity-card" data-animate data-delay="3">
+            <div class="amenity-icon">
+              <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M8 30h24M10 30V20M30 30V20M8 20h24M20 10v4M16 14c0-2.21 1.79-4 4-4s4 1.79 4 4" stroke="#c9a84c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M14 20v-3a6 6 0 0112 0v3" stroke="#c9a84c" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="amenity-name">Swimming Pool</h3>
+            <p class="amenity-desc">Rooftop infinity pool with breathtaking views of Acrocorinth</p>
+          </div>
+
+          <div class="amenity-card" data-animate data-delay="4">
+            <div class="amenity-icon">
+              <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect x="6" y="12" width="28" height="18" rx="3" stroke="#c9a84c" stroke-width="2"/>
+                <circle cx="20" cy="21" r="3" stroke="#c9a84c" stroke-width="2"/>
+                <path d="M11 12V10a2 2 0 012-2h14a2 2 0 012 2v2" stroke="#c9a84c" stroke-width="2"/>
+                <circle cx="11" cy="21" r="1.5" fill="#c9a84c"/>
+                <circle cx="29" cy="21" r="1.5" fill="#c9a84c"/>
+              </svg>
+            </div>
+            <h3 class="amenity-name">Free Parking</h3>
+            <p class="amenity-desc">Secure on-site parking available at no extra charge for all guests</p>
+          </div>
+
+          <div class="amenity-card" data-animate data-delay="5">
+            <div class="amenity-icon">
+              <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M20 8c-2 0-4 2-4 4 0 3 2 5 4 8 2-3 4-5 4-8 0-2-2-4-4-4z" stroke="#c9a84c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="20" cy="12" r="1.5" fill="#c9a84c"/>
+                <path d="M12 24c-2 1-4 3-4 5h24c0-2-2-4-4-5" stroke="#c9a84c" stroke-width="2" stroke-linecap="round"/>
+                <path d="M15 24c0-2 2-4 5-6 3 2 5 4 5 6" stroke="#c9a84c" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="amenity-name">Spa &amp; Wellness</h3>
+            <p class="amenity-desc">Full-service spa with massage, sauna, and holistic treatments</p>
+          </div>
+
+          <div class="amenity-card" data-animate data-delay="6">
+            <div class="amenity-icon">
+              <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M12 28V18M28 28V18M10 28h20" stroke="#c9a84c" stroke-width="2" stroke-linecap="round"/>
+                <path d="M16 18c0-2.21 1.79-4 4-4s4 1.79 4 4" stroke="#c9a84c" stroke-width="2" stroke-linecap="round"/>
+                <path d="M14 18h12" stroke="#c9a84c" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="20" cy="12" r="2" stroke="#c9a84c" stroke-width="2"/>
+                <path d="M17 32h6" stroke="#c9a84c" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="amenity-name">Restaurant</h3>
+            <p class="amenity-desc">Award-winning on-site dining featuring local Greek ingredients and wines</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ROOMS ===================== -->
+    <section id="rooms" class="rooms section-padding">
+      <div class="container">
+        <div class="section-header" data-animate>
+          <span class="section-label">Accommodations</span>
+          <h2 class="section-title">Our Rooms &amp; Suites</h2>
+          <p class="section-desc">Choose your perfect sanctuary</p>
+        </div>
+        <div class="rooms-grid">
+
+          <div class="room-card" data-animate data-delay="1">
+            <div class="room-image">
+              <div class="room-placeholder room-classic"></div>
+              <div class="room-img-label">Classic Room</div>
+              <div class="room-badge">From &euro;120<span>/night</span></div>
+            </div>
+            <div class="room-content">
+              <h3 class="room-name">Classic Room</h3>
+              <p class="room-size">25 m&sup2; &bull; 1&ndash;2 Guests</p>
+              <p class="room-desc">
+                Elegant and comfortable, our Classic Rooms feature hand-crafted furnishings,
+                marble-tiled bathrooms, and views of our Mediterranean gardens.
+              </p>
+              <ul class="room-features">
+                <li>King or Twin beds</li>
+                <li>Air conditioning</li>
+                <li>Private balcony</li>
+                <li>Flat-screen TV</li>
+              </ul>
+              <div class="room-actions">
+                <a href="#" class="btn btn-outline-dark">Discover More</a>
+                <a href="#" class="btn btn-primary">Book Now</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="room-card room-card--featured" data-animate data-delay="2">
+            <div class="room-featured-label">Most Popular</div>
+            <div class="room-image">
+              <div class="room-placeholder room-deluxe"></div>
+              <div class="room-img-label">Deluxe Room</div>
+              <div class="room-badge">From &euro;180<span>/night</span></div>
+            </div>
+            <div class="room-content">
+              <h3 class="room-name">Deluxe Room</h3>
+              <p class="room-size">38 m&sup2; &bull; 1&ndash;3 Guests</p>
+              <p class="room-desc">
+                Our Deluxe Rooms offer expansive sea views, premium furnishings, and a
+                spacious private terrace perfect for watching the Greek sunset.
+              </p>
+              <ul class="room-features">
+                <li>King bed with premium linens</li>
+                <li>Panoramic sea view</li>
+                <li>Private terrace</li>
+                <li>Complimentary minibar</li>
+              </ul>
+              <div class="room-actions">
+                <a href="#" class="btn btn-outline-dark">Discover More</a>
+                <a href="#" class="btn btn-primary">Book Now</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="room-card" data-animate data-delay="3">
+            <div class="room-image">
+              <div class="room-placeholder room-suite"></div>
+              <div class="room-img-label">Corinth Suite</div>
+              <div class="room-badge">From &euro;320<span>/night</span></div>
+            </div>
+            <div class="room-content">
+              <h3 class="room-name">Corinth Suite</h3>
+              <p class="room-size">65 m&sup2; &bull; 2&ndash;4 Guests</p>
+              <p class="room-desc">
+                The pinnacle of luxury, our Corinth Suite offers a full living area, private
+                jacuzzi, and a rooftop access with views of both the ancient ruins and the Gulf.
+              </p>
+              <ul class="room-features">
+                <li>Separate living room</li>
+                <li>Private jacuzzi</li>
+                <li>Rooftop terrace access</li>
+                <li>Butler service</li>
+              </ul>
+              <div class="room-actions">
+                <a href="#" class="btn btn-outline-dark">Discover More</a>
+                <a href="#" class="btn btn-primary">Book Now</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== GALLERY ===================== -->
+    <section id="gallery" class="gallery section-padding bg-light">
+      <div class="container">
+        <div class="section-header" data-animate>
+          <span class="section-label">Visual Tour</span>
+          <h2 class="section-title">Gallery</h2>
+          <p class="section-desc">A glimpse into the world of Hotel Corinth</p>
+        </div>
+        <div class="gallery-grid" id="galleryGrid">
+          <div class="gallery-item gallery-item--large" data-index="0">
+            <div class="gallery-placeholder gal-1"></div>
+            <div class="gallery-label">Hotel Lobby</div>
+            <div class="gallery-overlay"><span class="gallery-zoom">+</span></div>
+          </div>
+          <div class="gallery-item" data-index="1">
+            <div class="gallery-placeholder gal-2"></div>
+            <div class="gallery-label">Deluxe Room</div>
+            <div class="gallery-overlay"><span class="gallery-zoom">+</span></div>
+          </div>
+          <div class="gallery-item" data-index="2">
+            <div class="gallery-placeholder gal-3"></div>
+            <div class="gallery-label">Mediterranean Garden</div>
+            <div class="gallery-overlay"><span class="gallery-zoom">+</span></div>
+          </div>
+          <div class="gallery-item gallery-item--tall" data-index="3">
+            <div class="gallery-placeholder gal-4"></div>
+            <div class="gallery-label">Rooftop Pool</div>
+            <div class="gallery-overlay"><span class="gallery-zoom">+</span></div>
+          </div>
+          <div class="gallery-item" data-index="4">
+            <div class="gallery-placeholder gal-5"></div>
+            <div class="gallery-label">Corinth Suite</div>
+            <div class="gallery-overlay"><span class="gallery-zoom">+</span></div>
+          </div>
+          <div class="gallery-item" data-index="5">
+            <div class="gallery-placeholder gal-6"></div>
+            <div class="gallery-label">Spa &amp; Wellness</div>
+            <div class="gallery-overlay"><span class="gallery-zoom">+</span></div>
+          </div>
+          <div class="gallery-item gallery-item--wide" data-index="6">
+            <div class="gallery-placeholder gal-7"></div>
+            <div class="gallery-label">Restaurant Terrace</div>
+            <div class="gallery-overlay"><span class="gallery-zoom">+</span></div>
+          </div>
+          <div class="gallery-item" data-index="7">
+            <div class="gallery-placeholder gal-8"></div>
+            <div class="gallery-label">View of Acrocorinth</div>
+            <div class="gallery-overlay"><span class="gallery-zoom">+</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lightbox -->
+      <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Image lightbox">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">&times;</button>
+        <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous image">&#8249;</button>
+        <div class="lightbox-content">
+          <div class="lightbox-image" id="lightboxImage"></div>
+          <p class="lightbox-caption" id="lightboxCaption"></p>
+        </div>
+        <button class="lightbox-next" id="lightboxNext" aria-label="Next image">&#8250;</button>
+      </div>
+    </section>
+
+    <!-- ===================== TESTIMONIALS ===================== -->
+    <section id="testimonials" class="testimonials section-padding">
+      <div class="container">
+        <div class="section-header" data-animate>
+          <span class="section-label">Guest Reviews</span>
+          <h2 class="section-title">What Our Guests Say</h2>
+          <p class="section-desc">Authentic experiences from around the world</p>
+        </div>
+        <div class="testimonials-grid">
+
+          <div class="testimonial-card" data-animate data-delay="1">
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">
+              "An extraordinary experience — the views of Acrocorinth from our suite were
+              breathtaking. The staff treated us like royalty. We will absolutely return."
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">EK</div>
+              <div class="author-info">
+                <strong class="author-name">Elena Konstantinidis</strong>
+                <span class="author-location">Athens, Greece</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card" data-animate data-delay="2">
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">
+              "The rooftop pool at sunset is something out of a dream. Corinth Hotel
+              perfectly balances ancient history with modern luxury. Simply magnificent."
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">MB</div>
+              <div class="author-info">
+                <strong class="author-name">Marco Bianchi</strong>
+                <span class="author-location">Rome, Italy</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card" data-animate data-delay="3">
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">
+              "The restaurant alone is worth the trip. Fresh seafood, local wines, and
+              a terrace overlooking the ruins — I've never dined anywhere more special."
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">SL</div>
+              <div class="author-info">
+                <strong class="author-name">Sophie Laurent</strong>
+                <span class="author-location">Paris, France</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card" data-animate data-delay="4">
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">
+              "As a Greek myself, I can say Hotel Corinth captures everything beautiful
+              about our country and elevates it. The spa treatments are world-class."
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">AP</div>
+              <div class="author-info">
+                <strong class="author-name">Andreas Papadopoulos</strong>
+                <span class="author-location">Thessaloniki, Greece</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card" data-animate data-delay="5">
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">
+              "We visited for our anniversary and the hotel arranged a private tour
+              of Ancient Corinth followed by a candlelit dinner. Absolutely perfect."
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">CB</div>
+              <div class="author-info">
+                <strong class="author-name">Claire Beaumont</strong>
+                <span class="author-location">London, United Kingdom</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card" data-animate data-delay="6">
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-text">
+              "The Corinth Suite exceeded every expectation. Waking up to the Gulf
+              of Corinth from your private terrace — this is what travel is for."
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">DS</div>
+              <div class="author-info">
+                <strong class="author-name">Dimitris Stavros</strong>
+                <span class="author-location">Nicosia, Cyprus</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CTA STRIP ===================== -->
+    <section class="cta-strip">
+      <div class="cta-strip-overlay"></div>
+      <div class="container cta-strip-inner">
+        <div class="cta-strip-content" data-animate>
+          <p class="cta-strip-label">Limited Availability — Summer 2026</p>
+          <h2 class="cta-strip-title">Reserve Your Stay in Ancient Corinth</h2>
+          <p class="cta-strip-desc">Experience the heart of Greek history from the comfort of luxury. Early bookings receive complimentary breakfast for two.</p>
+        </div>
+        <div class="cta-strip-action" data-animate data-delay="2">
+          <a href="#rooms" class="btn btn-primary cta-strip-btn">Book Your Room</a>
+          <a href="#contact" class="btn btn-outline cta-strip-link">Contact Us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ATTRACTIONS ===================== -->
+    <section id="attractions" class="attractions section-padding bg-light">
+      <div class="container">
+        <div class="section-header" data-animate>
+          <span class="section-label">Explore Corinth</span>
+          <h2 class="section-title">Nearby Attractions</h2>
+          <p class="section-desc">History, nature, and adventure — all within reach</p>
+        </div>
+        <div class="attractions-grid">
+
+          <div class="attraction-card" data-animate data-delay="1">
+            <div class="attraction-image">
+              <div class="attraction-placeholder attr-1"></div>
+              <div class="attraction-img-label">Ancient Corinth</div>
+              <div class="attraction-badge">3 km away</div>
+            </div>
+            <div class="attraction-content">
+              <h3 class="attraction-name">Ancient Corinth Ruins</h3>
+              <p class="attraction-desc">
+                Walk through millennia of history at one of Greece's most significant
+                archaeological sites, featuring the Temple of Apollo and the ancient Agora.
+              </p>
+              <a href="https://maps.google.com/?q=Ancient+Corinth+Greece" target="_blank" rel="noopener noreferrer" class="attraction-link">View Location &rarr;</a>
+            </div>
+          </div>
+
+          <div class="attraction-card" data-animate data-delay="2">
+            <div class="attraction-image">
+              <div class="attraction-placeholder attr-2"></div>
+              <div class="attraction-img-label">Acrocorinth</div>
+              <div class="attraction-badge">5 km away</div>
+            </div>
+            <div class="attraction-content">
+              <h3 class="attraction-name">Acrocorinth</h3>
+              <p class="attraction-desc">
+                Hike to the iconic hilltop fortress of Acrocorinth for sweeping panoramic
+                views of the Peloponnese and the turquoise Gulf of Corinth far below.
+              </p>
+              <a href="https://maps.google.com/?q=Acrocorinth+Greece" target="_blank" rel="noopener noreferrer" class="attraction-link">View Location &rarr;</a>
+            </div>
+          </div>
+
+          <div class="attraction-card" data-animate data-delay="3">
+            <div class="attraction-image">
+              <div class="attraction-placeholder attr-3"></div>
+              <div class="attraction-img-label">Gulf of Corinth</div>
+              <div class="attraction-badge">2 km away</div>
+            </div>
+            <div class="attraction-content">
+              <h3 class="attraction-name">Gulf of Corinth Beaches</h3>
+              <p class="attraction-desc">
+                Relax on the pristine pebble and sand beaches lining the turquoise Gulf
+                of Corinth, with crystal-clear waters and dramatic mountain backdrops.
+              </p>
+              <a href="https://maps.google.com/?q=Gulf+of+Corinth+Beach+Greece" target="_blank" rel="noopener noreferrer" class="attraction-link">View Location &rarr;</a>
+            </div>
+          </div>
+
+          <div class="attraction-card" data-animate data-delay="4">
+            <div class="attraction-image">
+              <div class="attraction-placeholder attr-4"></div>
+              <div class="attraction-img-label">Corinth Canal</div>
+              <div class="attraction-badge">8 km away</div>
+            </div>
+            <div class="attraction-content">
+              <h3 class="attraction-name">Corinth Canal</h3>
+              <p class="attraction-desc">
+                Marvel at the engineering wonder of the 19th century — the Corinth Canal
+                cuts 6.4 km through solid rock, separating mainland Greece from the Peloponnese.
+              </p>
+              <a href="https://maps.google.com/?q=Corinth+Canal+Greece" target="_blank" rel="noopener noreferrer" class="attraction-link">View Location &rarr;</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== BLOG ===================== -->
+    <section id="blog" class="blog section-padding">
+      <div class="container">
+        <div class="section-header" data-animate>
+          <span class="section-label">Stories &amp; Tips</span>
+          <h2 class="section-title">From Our Journal</h2>
+          <p class="section-desc">Discover the best of Corinth through our travel stories</p>
+        </div>
+        <div class="blog-grid">
+
+          <article class="blog-card" data-animate data-delay="1">
+            <div class="blog-image">
+              <div class="blog-placeholder blog-1"></div>
+              <span class="blog-category">Travel Guide</span>
+            </div>
+            <div class="blog-content">
+              <div class="blog-meta">
+                <span class="blog-date">March 15, 2026</span>
+                <span class="blog-read">5 min read</span>
+              </div>
+              <h3 class="blog-title">Exploring Ancient Corinth: A Day in History</h3>
+              <p class="blog-excerpt">
+                Discover the archaeological wonders that make Corinth one of Greece's most
+                fascinating destinations — from the Temple of Apollo to the sacred Fountain of Peirene.
+              </p>
+              <a href="#" class="blog-link">Read More &rarr;</a>
+            </div>
+          </article>
+
+          <article class="blog-card" data-animate data-delay="2">
+            <div class="blog-image">
+              <div class="blog-placeholder blog-2"></div>
+              <span class="blog-category">Dining</span>
+            </div>
+            <div class="blog-content">
+              <div class="blog-meta">
+                <span class="blog-date">April 3, 2026</span>
+                <span class="blog-read">4 min read</span>
+              </div>
+              <h3 class="blog-title">The Best Seafood Near the Gulf of Corinth</h3>
+              <p class="blog-excerpt">
+                From freshly grilled octopus to locally caught sea bass, our guide to the
+                finest dining experiences along the enchanting Gulf of Corinth coastline.
+              </p>
+              <a href="#" class="blog-link">Read More &rarr;</a>
+            </div>
+          </article>
+
+          <article class="blog-card" data-animate data-delay="3">
+            <div class="blog-image">
+              <div class="blog-placeholder blog-3"></div>
+              <span class="blog-category">Adventure</span>
+            </div>
+            <div class="blog-content">
+              <div class="blog-meta">
+                <span class="blog-date">April 28, 2026</span>
+                <span class="blog-read">6 min read</span>
+              </div>
+              <h3 class="blog-title">Hiking Acrocorinth: What to Know Before You Go</h3>
+              <p class="blog-excerpt">
+                Everything you need for a memorable hike to the fortress of Acrocorinth —
+                best trails, timing, what to bring, and the views that await at the summit.
+              </p>
+              <a href="#" class="blog-link">Read More &rarr;</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section id="faq" class="faq section-padding bg-light">
+      <div class="container">
+        <div class="section-header" data-animate>
+          <span class="section-label">Questions</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-desc">Everything you need to know before your stay</p>
+        </div>
+        <div class="faq-list" id="faqList" data-animate>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>What are the check-in and check-out times at Hotel Corinth?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Check-in is from 14:00 (2:00 PM) and check-out is by 12:00 (noon). Early check-in and late check-out may be arranged subject to availability — please contact us in advance and we will do our best to accommodate your request.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Is breakfast included in the room rate?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Our Deluxe and Suite room categories include a full Mediterranean breakfast each morning. Classic Rooms can add breakfast for €18 per person per day. We serve breakfast from 07:00 to 10:30 in our on-site restaurant.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Do you offer airport or port transfers?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Yes, we offer private transfers to and from Athens International Airport (Eleftherios Venizelos) and the Port of Piraeus. Please request a transfer at least 24 hours before your arrival by emailing info@hotelcorinth.gr or calling our front desk.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Is Hotel Corinth pet-friendly?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>We welcome well-behaved dogs and cats in our Classic Rooms (subject to availability) with a small cleaning fee of €25 per stay. Pets are not permitted in the restaurant, pool area, or spa. Please inform us at the time of booking if you plan to bring a pet.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>What payment methods are accepted?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>We accept all major credit and debit cards (Visa, Mastercard, American Express), cash in Euros, and bank transfers. A valid credit card is required to hold all reservations. Contactless payments are available at the front desk.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>What is your cancellation policy?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Reservations cancelled more than 48 hours before the check-in date are fully refunded. Cancellations within 48 hours are charged one night's room rate. Non-refundable promotional rates are clearly marked at the time of booking.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>How far is the hotel from the Ancient Corinth ruins?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>The ancient ruins of Corinth are approximately 3 km from the hotel — about a 10-minute drive or a pleasant 35-minute walk through the town. We offer a complimentary shuttle to the archaeological site twice daily (09:00 and 11:00). Ask our concierge for guided tour arrangements.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Do you offer guided tours of the local attractions?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Yes! Our concierge team can arrange private or group guided tours of Ancient Corinth, Acrocorinth, the Corinth Canal, and the wider Peloponnese region. We also partner with local operators for cooking classes, wine tastings, and sailing excursions on the Gulf of Corinth.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer id="contact" class="footer">
+    <div class="footer-top container">
+
+      <div class="footer-brand">
+        <a href="#home" class="footer-logo">
+          <svg class="logo-svg" width="22" height="22" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+            <rect x="1" y="1" width="24" height="3" rx="1.5" fill="currentColor"/>
+            <rect x="3" y="4" width="20" height="2" rx="1" fill="currentColor"/>
+            <rect x="3.5" y="6" width="3.5" height="13" rx="1" fill="currentColor"/>
+            <rect x="11.25" y="6" width="3.5" height="13" rx="1" fill="currentColor"/>
+            <rect x="19" y="6" width="3.5" height="13" rx="1" fill="currentColor"/>
+            <rect x="3" y="19" width="20" height="2" rx="1" fill="currentColor"/>
+            <rect x="1" y="21" width="24" height="3" rx="1.5" fill="currentColor"/>
+          </svg>
+          <span>Corinth</span>
+        </a>
+        <p class="footer-tagline">Where Ancient Elegance Meets Modern Luxury</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook" class="social-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+            </svg>
+          </a>
+          <a href="#" aria-label="Instagram" class="social-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+            </svg>
+          </a>
+          <a href="#" aria-label="TripAdvisor" class="social-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#rooms">Rooms &amp; Suites</a></li>
+          <li><a href="#amenities">Amenities</a></li>
+          <li><a href="#attractions">Attractions</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Policies</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Refund Policy</a></li>
+          <li><a href="#">Terms &amp; Conditions</a></li>
+          <li><a href="#">Cookie Policy</a></li>
+          <li><a href="#">Accessibility</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <address>
+          <p>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Damaskinou 12, Corinth 20100, Greece
+          </p>
+          <p>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8 19.79 19.79 0 01.0 1.17 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            <a href="tel:+302741000000">+30 274 100 0000</a>
+          </p>
+          <p>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <a href="mailto:info@hotelcorinth.gr">info@hotelcorinth.gr</a>
+          </p>
+        </address>
+      </div>
+
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 Hotel Corinth. All Rights Reserved.</p>
+        <p>Corinth, Greece</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
